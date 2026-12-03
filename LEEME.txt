@@ -1,0 +1,23 @@
+Sitio creado con el Editor Bootstrap 5
+=========================================
+
+Abre index.html en el navegador o sube TODA la carpeta a cualquier
+alojamiento web (no necesita servidor especial).
+
+Páginas:
+  - index.html  (index)
+  - servicios.html  (Servicios)
+  - galeria.html  (Galería)
+  - contacto.html  (Contacto)
+
+Funciones que dependen de un servicio externo:
+  - Bootstrap e iconos: cdn.jsdelivr.net. Actívalo en Sitio → Exportación para incluirlos en el ZIP.
+  - Tipografías: fonts.googleapis.com. Sin conexión se usan las tipografías de respaldo.
+  - Formulario de contacto: sin destino configurado. Usa el destino elegido en Sitio → Formularios.
+  - Fondo de partículas: cdn.jsdelivr.net (tsParticles). Sin conexión el fondo queda liso; el contenido se ve igual.
+  - Botón de WhatsApp: wa.me. Abre WhatsApp.
+
+Carpetas:
+  css/      site.css (identidad visual) y un .css por página
+  js/       site.js (menú, animaciones…), formularios.js (envío del formulario)
+  assets/   imágenes, videos y archivos del sitio
